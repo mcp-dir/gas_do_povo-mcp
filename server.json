@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/gas_do_povo-mcp",
+  "title": "Gás do Povo",
+  "description": "Looks up a person's Gás do Povo program benefits and pickups from the CPF, with period, amount, outl",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/gas_do_povo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_gas_do_povo"
+    }
+  ]
+}
